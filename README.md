@@ -1,3 +1,5 @@
+This is my first AI hands-on learning from Vercel.s
+
 # Builders Guide to the AI SDK: starter
 
 > This is the starter for **[Builders Guide to the AI SDK](https://vercel.com/academy/ai-sdk)** on Vercel Academy. Start at [lesson 1.3, AI SDK Dev Setup](https://vercel.com/academy/ai-sdk/ai-sdk-dev-setup).
